@@ -1,0 +1,5 @@
+{
+  "name": "QuickBite",
+  "description": "A modern, full-stack food delivery platform with real-time tracking, restaurant management, and delivery partner panels.",
+  "requestFramePermissions": ["geolocation"]
+}
